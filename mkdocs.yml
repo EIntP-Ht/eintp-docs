@@ -1,0 +1,8 @@
+site_name: eintp
+site_description: Einfuehrung in die neutestamentliche Philologie — Dachprojekt fuer tosion (Engine), horev (Heimat), otzar (Speicher).
+
+nav:
+  - Home: index.md
+
+theme:
+  name: readthedocs
